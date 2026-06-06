@@ -28,8 +28,6 @@ class ArrowClipper extends CustomClipper<Path> {
         return _getBottomPath(size);
       case Edge.LEFT:
         return _getLeftPath(size);
-      default:
-        return _getRightPath(size);
     }
   }
 

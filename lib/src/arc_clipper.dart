@@ -12,7 +12,7 @@ class ArcClipper extends CustomClipper<Path> {
     path.lineTo(0, size.height * .7);
     path.arcToPoint(
       Offset(size.width, size.height),
-      radius: Radius.elliptical(30, 10),
+      radius: const Radius.elliptical(30, 10),
     );
     path.lineTo(size.width, 0);
 

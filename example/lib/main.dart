@@ -1,71 +1,75 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_custom_clippers/flutter_custom_clippers.dart';
 
-void main() => runApp(MyApp());
+void main() => runApp(const MyApp());
 
 class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return const MaterialApp(
       home: HomeScreen(),
     );
   }
 }
 
 class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Flutter custom clipper example"),
+        title: const Text("Flutter custom clipper example"),
       ),
       body: ListView(
-        padding: EdgeInsets.all(20.0),
+        padding: const EdgeInsets.all(20.0),
         children: <Widget>[
           ClipPath(
             clipper: WaveClipperOne(flip: true, reverse: true),
             child: Container(
               height: 120,
               color: Colors.orange,
-              child: Center(
+              child: const Center(
                   child: Text("WaveClipperTwo(flip: true,reverse: true)")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: WaveClipperOne(flip: true),
             child: Container(
               height: 120,
               color: Colors.orange,
-              child: Center(child: Text("WaveClipperTwo(flip: true)")),
+              child: const Center(child: Text("WaveClipperTwo(flip: true)")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: WaveClipperTwo(flip: true, reverse: true),
             child: Container(
               height: 120,
               color: Colors.orange,
-              child: Center(
+              child: const Center(
                   child: Text("WaveClipperTwo(flip: true,reverse:true)")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: WaveClipperTwo(flip: true),
             child: Container(
               height: 120,
               color: Colors.orange,
-              child: Center(child: Text("WaveClipperTwo(flip: true)")),
+              child: const Center(child: Text("WaveClipperTwo(flip: true)")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: OvalBottomBorderClipper(),
             child: Container(
               height: 100,
               color: Colors.blue,
-              child: Center(child: Text("OvalBottomBorderClipper()")),
+              child: const Center(child: Text("OvalBottomBorderClipper()")),
             ),
           ),
           const SizedBox(height: 10.0),
@@ -74,7 +78,7 @@ class HomeScreen extends StatelessWidget {
             child: Container(
               height: 100,
               color: Colors.red,
-              child: Center(child: Text("OvalRightBorderClipper()")),
+              child: const Center(child: Text("OvalRightBorderClipper()")),
             ),
           ),
           const SizedBox(height: 10.0),
@@ -84,7 +88,7 @@ class HomeScreen extends StatelessWidget {
               height: 200,
               color: Colors.pink,
               //play with scals to get more clear versions
-              child: Center(child: Text("SideCutClipper()")),
+              child: const Center(child: Text("SideCutClipper()")),
             ),
           ),
           const SizedBox(height: 10.0),
@@ -93,7 +97,7 @@ class HomeScreen extends StatelessWidget {
             child: Container(
               height: 100,
               color: Colors.green,
-              child: Center(child: Text("OvalLeftBorderClipper()")),
+              child: const Center(child: Text("OvalLeftBorderClipper()")),
             ),
           ),
           const SizedBox(height: 10.0),
@@ -102,7 +106,7 @@ class HomeScreen extends StatelessWidget {
             child: Container(
               height: 100,
               color: Colors.pink,
-              child: Center(child: Text("ArcClipper()")),
+              child: const Center(child: Text("ArcClipper()")),
             ),
           ),
           ClipPath(
@@ -110,16 +114,16 @@ class HomeScreen extends StatelessWidget {
             child: Container(
               height: 100,
               color: Colors.indigo,
-              child: Center(child: Text("PointsClipper()")),
+              child: const Center(child: Text("PointsClipper()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: TriangleClipper(),
             child: Container(
               height: 100,
               color: Colors.deepOrange,
-              child: Center(child: Text("TriangleClipper()")),
+              child: const Center(child: Text("TriangleClipper()")),
             ),
           ),
           ClipPath(
@@ -127,205 +131,260 @@ class HomeScreen extends StatelessWidget {
             child: Container(
               height: 100,
               color: Colors.deepPurple,
-              child: Center(child: Text("MovieTicketClipper()")),
+              child: const Center(child: Text("MovieTicketClipper()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: MovieTicketBothSidesClipper(),
             child: Container(
               height: 100,
               color: Colors.green,
-              child: Center(child: Text("MovieTicketBothSidesClipper()")),
+              child: const Center(child: Text("MovieTicketBothSidesClipper()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: MultipleRoundedCurveClipper(),
             child: Container(
               height: 100,
               color: Colors.pink,
-              child: Center(child: Text("MultipleRoundedCurveClipper()")),
+              child: const Center(child: Text("MultipleRoundedCurveClipper()")),
             ),
           ),
-          SizedBox(height: 20.0),
+          const SizedBox(height: 20.0),
           ClipPath(
             clipper: MultiplePointedEdgeClipper(),
             child: Container(
               height: 100,
               color: Colors.green,
-              child: Center(child: Text("MultiplePointedEdgeClipper()")),
+              child: const Center(child: Text("MultiplePointedEdgeClipper()")),
             ),
           ),
-          SizedBox(height: 20.0),
+          const SizedBox(height: 20.0),
           ClipPath(
             clipper: OctagonalClipper(),
             child: Container(
               height: 220,
               color: Colors.red,
-              child: Center(child: Text("OctagonalClipper()")),
+              child: const Center(child: Text("OctagonalClipper()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: HexagonalClipper(),
             child: Container(
               height: 220,
               color: Colors.blueAccent,
-              child: Center(child: Text("HexagonalClipper()")),
+              child: const Center(child: Text("HexagonalClipper()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: HexagonalClipper(reverse: true),
             child: Container(
               height: 220,
               color: Colors.orangeAccent,
-              child: Center(child: Text("HexagonalClipper(reverse: true)")),
+              child:
+                  const Center(child: Text("HexagonalClipper(reverse: true)")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: ParallelogramClipper(),
             child: Container(
               height: 220,
               color: Colors.pinkAccent,
-              child: Center(child: Text("ParallelogramClipper()")),
+              child: const Center(child: Text("ParallelogramClipper()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: DiagonalPathClipperOne(),
             child: Container(
               height: 120,
               color: Colors.red,
-              child: Center(child: Text("DiagonalPathClipper()")),
+              child: const Center(child: Text("DiagonalPathClipper()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: DiagonalPathClipperTwo(),
             child: Container(
               height: 120,
               color: Colors.pink,
-              child: Center(child: Text("DiagonalPathClipper()")),
+              child: const Center(child: Text("DiagonalPathClipper()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: WaveClipperOne(),
             child: Container(
               height: 120,
               color: Colors.deepPurple,
-              child: Center(child: Text("WaveClipperOne()")),
+              child: const Center(child: Text("WaveClipperOne()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: WaveClipperOne(reverse: true),
             child: Container(
               height: 120,
               color: Colors.deepPurple,
-              child: Center(child: Text("WaveClipperOne(reverse: true)")),
+              child: const Center(child: Text("WaveClipperOne(reverse: true)")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: WaveClipperTwo(),
             child: Container(
               height: 120,
               color: Colors.orange,
-              child: Center(child: Text("WaveClipperTwo()")),
+              child: const Center(child: Text("WaveClipperTwo()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: WaveClipperTwo(reverse: true),
             child: Container(
               height: 120,
               color: Colors.orange,
-              child: Center(child: Text("WaveClipperTwo(reverse: true)")),
+              child: const Center(child: Text("WaveClipperTwo(reverse: true)")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: RoundedDiagonalPathClipper(),
             child: Container(
               height: 320,
-              decoration: BoxDecoration(
+              decoration: const BoxDecoration(
                 borderRadius: BorderRadius.all(Radius.circular(50.0)),
                 color: Colors.orange,
               ),
-              child: Center(child: Text("RoundedDiagonalPathClipper()")),
+              child: const Center(child: Text("RoundedDiagonalPathClipper()")),
             ),
           ),
-          SizedBox(height: 10.0),
+          const SizedBox(height: 10.0),
           ClipPath(
             clipper: OvalTopBorderClipper(),
             child: Container(
               height: 120,
               color: Colors.yellow,
-              child: Center(child: Text("OvalTopBorderClipper()")),
+              child: const Center(child: Text("OvalTopBorderClipper()")),
             ),
           ),
-          SizedBox(height: 10),
+          const SizedBox(height: 10),
           ClipPath(
             clipper: ArrowClipper(70, 80, Edge.LEFT),
             child: Container(
               height: 120,
               color: Colors.pink,
-              child: Center(child: Text("ArrowClipper()")),
+              child: const Center(child: Text("ArrowClipper()")),
             ),
           ),
-          SizedBox(height: 10),
+          const SizedBox(height: 10),
           ClipPath(
             clipper: ArrowClipper(70, 80, Edge.RIGHT),
             child: Container(
               height: 120,
               color: Colors.red,
-              child: Center(child: Text("ArrowClipper()")),
+              child: const Center(child: Text("ArrowClipper()")),
             ),
           ),
-          SizedBox(height: 10),
+          const SizedBox(height: 10),
           ClipPath(
             clipper: ArrowClipper(20, 300, Edge.TOP),
             child: Container(
               height: 70,
               width: 50,
               color: Colors.blue,
-              child: Center(child: Text("ArrowClipper()")),
+              child: const Center(child: Text("ArrowClipper()")),
             ),
           ),
-          SizedBox(height: 10),
+          const SizedBox(height: 10),
           ClipPath(
             clipper: ArrowClipper(70, 80, Edge.BOTTOM),
             child: Container(
               height: 120,
               color: Colors.green,
-              child: Center(child: Text("ArrowClipper()")),
+              child: const Center(child: Text("ArrowClipper()")),
             ),
           ),
-          SizedBox(height: 10),
+          const SizedBox(height: 10),
           ClipPath(
             clipper: StarClipper(8),
             child: Container(
               height: 450,
               color: Colors.indigo,
-              child: Center(child: Text("StarClipper()")),
+              child: const Center(child: Text("StarClipper()")),
             ),
           ),
           ClipPath(
             clipper: MessageClipper(borderRadius: 16),
             child: Container(
               height: 200,
-              decoration: BoxDecoration(
+              decoration: const BoxDecoration(
                 borderRadius: BorderRadius.all(Radius.circular(16.0)),
                 color: Colors.red,
               ),
-              child: Center(child: Text("MessageClipper()")),
+              child: const Center(child: Text("MessageClipper()")),
             ),
           ),
-          SizedBox(height: 20),
+          ClipPath(
+            clipper: StampClipper(),
+            child: Container(
+              height: 150,
+              width: 150,
+              color: Colors.purple,
+              child: const Center(child: Text("StampClipper()")),
+            ),
+          ),
+          const SizedBox(height: 20),
+          ClipPath(
+            clipper: PolygonClipper(6),
+            child: Container(
+              height: 200,
+              color: Colors.teal,
+              child: const Center(child: Text("PolygonClipper(6)")),
+            ),
+          ),
+          const SizedBox(height: 20),
+          ClipPath(
+            clipper: TicketNotchClipper(borderRadius: 10),
+            child: Container(
+              height: 100,
+              color: Colors.amber,
+              child: const Center(child: Text("TicketNotchClipper()")),
+            ),
+          ),
+          const SizedBox(height: 20),
+          ClipPath(
+            clipper: DirectionalMessageClipper(edge: MessageEdge.left),
+            child: Container(
+              height: 100,
+              color: Colors.blueGrey,
+              child: const Center(child: Text("DirectionalMessageClipper(left)")),
+            ),
+          ),
+          const SizedBox(height: 20),
+          ClipPath(
+            clipper: ConcaveCornerClipper(),
+            child: Container(
+              height: 150,
+              color: Colors.deepPurpleAccent,
+              child: const Center(child: Text("ConcaveCornerClipper()")),
+            ),
+          ),
+          const SizedBox(height: 20),
+          ClipPath(
+            clipper: BlobClipper(id: 42),
+            child: Container(
+              height: 200,
+              color: Colors.cyan,
+              child: const Center(child: Text("BlobClipper()")),
+            ),
+          ),
+          const SizedBox(height: 20),
           ClipPath(
             clipper: WavyCircleClipper(32),
             child: Container(

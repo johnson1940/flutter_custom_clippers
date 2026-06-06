@@ -11,7 +11,8 @@ class MultipleRoundedCurveClipper extends CustomClipper<Path> {
     var increment = size.width / 20;
     while (curXPos < size.width) {
       curXPos += increment;
-      path.arcToPoint(Offset(curXPos, curYPos), radius: Radius.circular(5));
+      path.arcToPoint(Offset(curXPos, curYPos),
+          radius: const Radius.circular(5));
     }
     path.lineTo(size.width, 0);
     return path;

@@ -1,3 +1,12 @@
+## 2.2.0
+* Modernized package for Dart 3.0+
+* Added `flutter_lints` and fixed existing linting issues
+* Updated example project and added smoke tests
+* Added 20+ new clippers including: `StampClipper`, `PolygonClipper`, `TrapezoidClipper`, `SkewClipper`, `TicketNotchClipper`, `StepClipper`, `DirectionalMessageClipper`, `ConcaveCornerClipper`, `SelectiveBevelClipper`, `BlobClipper`, `HeartClipper`, `CrossClipper`, `MoonClipper`, `CloverClipper`, `HoleClipper`, `SemicircleClipper`, `RibbonClipper`, and `ArchClipper`.
+
+## 2.1.0
+* Maintenance update
+
 ## 2.0.0
 * Null safety migration
 
